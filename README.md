@@ -41,7 +41,7 @@ If nobody has told you AI is allowed, assume it isn't. Using it anyway can get y
 You need Python 3.11 or newer, and nothing to install.
 
 ```sh
-git clone https://github.com/owerre/ai-assisted-interview-handbook.git
+git clone https://github.com/codebaobab-hq/ai-assisted-interview-handbook.git
 cd ai-assisted-interview-handbook/exercises/double-charge
 python3 -m unittest test_starter   # passes
 ```
