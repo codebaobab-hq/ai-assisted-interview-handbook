@@ -41,7 +41,7 @@ If nobody has told you AI is allowed, assume it isn't. Using it anyway can get y
 You need Python 3.11 or newer, and nothing to install.
 
 ```sh
-git clone https://github.com/Owerre/ai-assisted-interview-handbook.git
+git clone https://github.com/owerre/ai-assisted-interview-handbook.git
 cd ai-assisted-interview-handbook/exercises/double-charge
 python3 -m unittest test_starter   # passes
 ```
@@ -54,6 +54,6 @@ Corrections are welcome, especially to the company table. Open an issue or a pul
 
 ## About
 
-Written by [Solomon Owerre](https://github.com/Owerre), who builds [CodeBaobab](https://codebaobab.com). For a full timed round with a scorecard, try the free [Video Analytics round](https://codebaobab.com/griot/video-analytics-round) on Griot.
+Written by [Solomon Owerre](https://github.com/owerre), who builds [CodeBaobab](https://codebaobab.com). For a full timed round with a scorecard, try the free [Video Analytics round](https://codebaobab.com/griot/video-analytics-round) on Griot.
 
 The text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the code in `exercises/` under [MIT](exercises/LICENSE).
